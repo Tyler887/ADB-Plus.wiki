@@ -3,6 +3,6 @@ Welcome to the Android Debug Bridge Plus wiki!
 '''NOTE! This wiki is written in MediaWiki. If you create a new article, then if the article is not in the MediaWiki format, then it will be converted and changed into that format.'''
 
 To join:
-1. Sign up for GitHub if you already have not.
-2. Press "New Page" on the Main Page.
-3. Name the article "User:<nowiki><username></nowiki>" to make a user page!
+First, sign up for GitHub if you already have not.
+Then, press "New Page" on the [[Main Page]].
+Name the article "User:<nowiki><username></nowiki>" to make a user page!
