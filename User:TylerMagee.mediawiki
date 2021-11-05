@@ -1,0 +1,1 @@
+'''I am a bureaucrat and the owner of this wiki.'''
