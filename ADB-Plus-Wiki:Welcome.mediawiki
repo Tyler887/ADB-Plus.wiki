@@ -1,6 +1,6 @@
 Welcome to the Android Debug Bridge Plus wiki!
 
-'''NOTE! This wiki is written in MediaWiki. If you create a new article, then if the article is not in the MediaWiki format, then it will be converted and changed into that format.'''
+'''NOTE! This wiki is written in MediaWiki. If you create a new article, then if the article is not in the MediaWiki format, then it will be converted and changed into that format. Wiki elements can be Markdown based.'''
 
 To join:
 First, sign up for GitHub if you already have not.
